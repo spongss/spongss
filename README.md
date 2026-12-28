@@ -8,7 +8,19 @@
     
 <table>
 <img src="https://github.com/spongss/spongss/blob/main/cutespongs%20no%20bg.png?raw=true"
-  width="250"
+  width="200"
   title="art by cutespongs on twt"
   align="left"/>
   </table>
+
+</p>
+<table>
+      <td> $\color{#F5A627}{\text{-i dont care about honor!? if i cared about honor i wouldnt have 2500 deaths}}$ 
+      </td>
+    </tr>
+    <table>
+    <tr>
+<h4 align="left">
+  <img src="https://8upload.com/image/91b5af25fdee604c/IMG_9657.gif" width="20">$\color{#FFBF4A}{\text{ ࣪  ֶָ֢ ⊹ ࣪  ໒꒱}}$ $\color{#FFC354}{\text{laami}}$ $\color{#FFCF73}{\text{ , }}$ <br>
+  $\color{#FFCF73}{\text{ ㅤㅤ }}$ $\color{#FFD380}{\text{ she }}$ $\color{#F5A627}{\text{ / }}$ $\color{#FFDC99}{\text{ he }}$ $\color{#F5A627}{\text{ / }}$ $\color{#FFE6B0}{\text{ any }}$ $\color{#F5A627}{\text{ 𓂃𓏲 }}$
+  <img src="https://i.ibb.co/nBHjn4v/IMG-6110.png" width="20" align="left"/>
