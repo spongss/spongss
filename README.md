@@ -1,4 +1,5 @@
-<img src="https://i.ibb.co/wRsM7Gh/IMG-5208.gif" width="30" align="center">$\color{#F5A627}{\text{→}}$ [main](https://github.com/5pokeishere) $\color{#F5A627}{\text{﹑}}$ [straw]() $\color{#F5A627}{\text{﹑}}$ [prns](https://en.pronouns.page/@sidefalls) $\color{#F5A627}{\text{𓂃˖ ࣪⊹}}$
+<h4 align="center">
+<img src="https://i.ibb.co/wRsM7Gh/IMG-5208.gif" width="30" align="center">$\color{#F5A627}{\text{→}}$<a href="https://github.com/5pokeishere">main</a> $\color{#F5A627}{\text{﹑}}$ <a href="">strw</a></sub> $\color{#F5A627}{\text{﹑}}$ <a href="https://en.pronouns.page/@sidefalls">prns</a></sub> $\color{#F5A627}{\text{𓂃˖ ࣪⊹}}$
   <br>
   <h4 align="center">
 <img src="https://komarev.com/ghpvc/?username=spongss&style=flat-circle&color=F5A627&label=ㅤragebaitsㅤ" alt="profile view counter" width="100">
