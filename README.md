@@ -44,4 +44,4 @@ align="right"/>
       <br>
       <br>
 <p align="right">
-   $\color{#F5A627}{\text{༄.°}}$ $\color{#F5A627}{\text{ minor }}$ $\color{#F5A627}{\text{ 𓏼 }}$ $\color{#F5A627}{\text{pol}}$ $\color{#F5A627}{\text{/}}$ $\color{#F5A627}{\text{eng}}$ $\color{#F5A627}{\text{◞ }}$ <img src="https://lh3.google.com/u/0/d/1nFbbyzUB2mVlijQ4C5bIEQBRm-j_jEAg=w1863-h883-iv2?auditContext=prefetch"
+   $\color{#F5A627}{\text{༄.°}}$ $\color{#F5A627}{\text{ minor }}$ $\color{#F5A627}{\text{ 𓏼 }}$ $\color{#F5A627}{\text{pol}}$ $\color{#F5A627}{\text{/}}$ $\color{#F5A627}{\text{eng}}$ $\color{#F5A627}{\text{◞ }}$ <img src="https://lh3.google.com/u/0/d/1nFbbyzUB2mVlijQ4C5bIEQBRm-j_jEAg=w1863-h883-iv2?auditContext=prefetch" width="100" align="right">
