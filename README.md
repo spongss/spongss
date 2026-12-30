@@ -26,3 +26,17 @@
   <img src="https://i.ibb.co/VxHxYXb/IMG-6106.gif" width="250" align="left"/> <br>
 <h4 align="left">
   $\color{#4AC1ED}{\text{ ㅤ. w2i}}$ <img src="https://i.ibb.co/5jN59h6/IMG-7346.gif" width="20"> $\color{#1A9EEB}{\text{c+h}}$ <img src="https://i.ibb.co/DDnVy7h/IMG-5192.gif" width="20"> $\color{#1F6CCF}{\text{offtab}}$
+
+<img src="https://github.com/spongss/spongss/blob/main/idk%20artist.png?raw=true"
+width="260"
+title="if u know artist pls tell"
+align="right"/>
+
+
+</p>
+<table align="right">
+      <td> $\color{#F5A627}{\text{okay-, if everyone else is fucked over, i dont care if i can play or not!}}$ 
+      </td>
+    </tr>
+    <table>
+    <tr>
