@@ -44,4 +44,9 @@ align="right"/>
       <br>
       <br>
 <p align="right">
-   $\color{#F5A627}{\text{༄.°}}$ $\color{#F5A627}{\text{ minor }}$ $\color{#F5A627}{\text{ 𓏼 }}$ $\color{#F5A627}{\text{pol}}$ $\color{#F5A627}{\text{/}}$ $\color{#F5A627}{\text{eng}}$ $\color{#F5A627}{\text{◞ }}$ <img src="https://lh3.google.com/u/0/d/1nFbbyzUB2mVlijQ4C5bIEQBRm-j_jEAg=w1863-h883-iv2?auditContext=prefetch" width="100" align="right">
+   $\color{#4AC1ED}{\text{༄.°}}$ $\color{#1CA7E8}{\text{ minor }}$ $\color{#1A9EEB}{\text{ 𓏼 }}$ $\color{#078AD9}{\text{pol}}$ $\color{#0777D9}{\text{/}}$ $\color{#1F6CCF}{\text{eng}}$ $\color{#0535B0}{\text{◞ }}$ <img src="https://i.postimg.cc/rs2fq9Y5/d5fa5589.gif" width="20" align="right"> <br>
+$\color{#0535B0}{\text{━━━╋}}$ $\color{#1F6CCF}{\text{ female }}$ $\color{#0777D9}{\text{ 𝓼 }}$ $\color{#078AD9}{\text{cupioromantic}}$ $\color{#0777D9}{\text{ ㅤ ㅤ}}$ <br>
+  <img src="https://64.media.tumblr.com/3e4ed76f674f4de51031ba3fd08b8e66/ddb75fe1265919cb-66/s250x400/b919fe7debafc52fbb0946c8a48e24e7d4867402.gif" width="250" align="right">
+<br>
+  <h4 align="right">
+      $\color{#4AC1ED}{\text{20+ dni}}$ <img src="https://files.catbox.moe/yoi049.gif" width="20"> $\color{#1A9EEB}{\text{c+h}}$ <img src="https://64.media.tumblr.com/a5442021415dfeed5bf554ec84b83cb6/ce4cfcc67947d75c-b5/s75x75_c1/d5008377b77fa77b7c2997d693574c9e64101dfa.gif" width="20"> $\color{#1F6CCF}{\text{offtab}}$
