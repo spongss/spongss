@@ -25,4 +25,4 @@
   $\color{#FFCF73}{\text{ ㅤㅤ }}$ $\color{#FFD380}{\text{ she }}$ $\color{#F5A627}{\text{ / }}$ $\color{#FFDC99}{\text{ he }}$ $\color{#F5A627}{\text{ / }}$ $\color{#FFE6B0}{\text{ any }}$ $\color{#F5A627}{\text{ 𓂃𓏲 }}$ </h4>
   <img src="https://i.ibb.co/VxHxYXb/IMG-6106.gif" width="250" align="left"/> <br>
 <h4 align="left">
-  $\color{#1A9EEB}{\text{ ㅤ. w2i}}$ <img src="https://i.ibb.co/5jN59h6/IMG-7346.gif" width="20"> $\color{#1A9EEB}{\text{c+h}}$ <img src="https://i.ibb.co/DDnVy7h/IMG-5192.gif" width="20"> $\color{#1A9EEB}{\text{offtab}}$
+  $\color{#4AC1ED}{\text{ ㅤ. w2i}}$ <img src="https://i.ibb.co/5jN59h6/IMG-7346.gif" width="20"> $\color{#1A9EEB}{\text{c+h}}$ <img src="https://i.ibb.co/DDnVy7h/IMG-5192.gif" width="20"> $\color{#1F6CCF}{\text{offtab}}$
